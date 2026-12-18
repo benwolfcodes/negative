@@ -1,20 +1,20 @@
 # Negative.
 
-A quiet, open-ended digital art studio inspired by masking tape, resist painting, and geometric printmaking. Create artwork by protecting areas of the paper, applying ink, and peeling away the masks to reveal what was underneath. There is no score, timer, or correct composition.
+A chill creative app inspired by masking tape, resist painting, and geometric art. Create by protecting areas of the canvas, applying ink, and peeling away the masks to reveal what was underneath. 
 
 ## Getting started
 
-Open `Negative.html` in a modern browser. Negative works with a mouse, touchscreen, or pen and requires no installation, account, network connection, or external assets.
+Open 'index.html' in a modern browser. Negative works with a mouse or touchscreen. There is no installation, account, network connection, or external assets.
 
 ## Mask → Paint → Peel → Repeat
 
 ### 1. Mask
 
-- **Tape dispenser:** Click or tap a starting point, then an ending point to lay down a strip of tape. You can also press and drag in one gesture. The preview shows the strip before it is placed.
+- **Tape dispenser:** Click or tap a starting point, then an ending point to lay down a strip of tape. You can also press and drag in one gesture.
 - **Circle / triangle:** Tap to place a mask at its default size, or drag to create a custom-sized shape.
 - **Pointer:** Select an existing mask. Drag the mask itself to move it. Pull the square handles to resize; pull the circular rotation handle to turn tape or triangles. Tape can become a rectangle or square, and circles stay circular.
 - **Duplicate:** Use the overlapping-squares icon beside a selected mask to create an offset copy with the same size and rotation.
-- **Invert:** Circles and triangles have a contextual positive/negative toggle. A positive mask protects the inside of the shape; a negative mask protects everything outside it, leaving the shape open for ink. Tape cannot be inverted.
+- **Invert:** Circles and triangles have a contextual positive/negative toggle. A positive mask protects the inside of the shape; a negative mask protects everything outside it, leaving the shape open for ink.
 
 Masks can overlap and extend beyond the artwork. Tap repeatedly in an overlapping area to cycle through the masks at that location.
 
@@ -68,7 +68,3 @@ Hold Shift while drawing tape or rotating to snap angles to 15-degree increments
 ## Hosting
 
 Negative is a standalone HTML file containing its HTML, CSS, JavaScript, procedural textures, and Web Audio sound effects. To publish it, upload `Negative.html` to any static web host. Rename a copy to `index.html` if you want it to be the landing page. No build step or backend is required. This README is separate from the app and is not required for it to run.
-
-## Project
-
-Negative is a companion to MondriApp, designed around tactile, minimalist, pressure-free creative play.
