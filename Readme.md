@@ -1,26 +1,28 @@
 # Negative.
 
-A chill creative app inspired by masking tape, resist painting, and geometric art. Create by protecting areas of the canvas, applying ink, and peeling away the masks to reveal what was underneath. 
+A quiet, open-ended digital art studio inspired by masking tape, resist painting, and geometric printmaking. Create artwork by protecting areas of the paper, applying ink, and peeling away the masks to reveal what was underneath. There is no score, timer, or correct composition.
 
 ## Getting started
 
-Open 'index.html' in a modern browser. Negative works with a mouse or touchscreen. There is no installation, account, network connection, or external assets.
+Open `index.html` in a modern browser. Negative works with a mouse, touchscreen, or pen and requires no installation, account, network connection, or external assets.
 
 ## Mask → Paint → Peel → Repeat
 
 ### 1. Mask
 
-- **Tape dispenser:** Click or tap a starting point, then an ending point to lay down a strip of tape. You can also press and drag in one gesture.
+The masking tools are the first row, with tape selected when the app opens. The pointer is at the right end of that row.
+
+- **Tape dispenser (default):** Click or tap a starting point, then an ending point to lay down a strip of tape. You can also press and drag in one gesture. The preview shows the strip before it is placed.
 - **Circle / triangle:** Tap to place a mask at its default size, or drag to create a custom-sized shape.
 - **Pointer:** Select an existing mask. Drag the mask itself to move it. Pull the square handles to resize; pull the circular rotation handle to turn tape or triangles. Tape can become a rectangle or square, and circles stay circular.
 - **Duplicate:** Use the overlapping-squares icon beside a selected mask to create an offset copy with the same size and rotation.
-- **Invert:** Circles and triangles have a contextual positive/negative toggle. A positive mask protects the inside of the shape; a negative mask protects everything outside it, leaving the shape open for ink.
+- **Invert:** Circles and triangles have a contextual positive/negative toggle. A positive mask protects the inside of the shape; a negative mask protects everything outside it, leaving the shape open for ink. Tape cannot be inverted.
 
 Masks can overlap and extend beyond the artwork. Tap repeatedly in an overlapping area to cycle through the masks at that location.
 
 ### 2. Paint
 
-Choose a base ink color from the large circular swatches. Use the finish controls below the masking tools to customize the next coat:
+Choose a base ink color from the large circular swatches in the second row. Use the finish controls in the third row to customize the next coat:
 
 | Control | Purpose |
 | --- | --- |
@@ -28,7 +30,7 @@ Choose a base ink color from the large circular swatches. Use the finish control
 | Fine grain | Toggle a delicate speckled texture. |
 | Coarse grain | Toggle a larger, more pronounced texture. |
 | Small white, grey, black circles | Choose the grain color independently of the base ink. |
-| Paint roller | Apply the chosen combination across the entire unmasked artwork. |
+| Paint roller | Apply the chosen combination across the entire unmasked artwork using the wide button on its own bottom row. |
 
 Fine and coarse grain are alternatives; tap an active grain button again to turn texture off. You can use solid ink alone, grain alone, or both together. With solid ink off, the grain is applied over the existing artwork rather than replacing it. The texture previews use a neutral backdrop when the solid base is off so light grain is easier to see.
 
@@ -67,4 +69,8 @@ Hold Shift while drawing tape or rotating to snap angles to 15-degree increments
 
 ## Hosting
 
-Negative is a standalone HTML file containing its HTML, CSS, JavaScript, procedural textures, and Web Audio sound effects. To publish it, upload `Negative.html` to any static web host. Rename a copy to `index.html` if you want it to be the landing page. No build step or backend is required. This README is separate from the app and is not required for it to run.
+Negative is a standalone HTML file containing its HTML, CSS, JavaScript, procedural textures, and Web Audio sound effects. To publish it, upload `index.html` to any static web host. For GitHub Pages, place `index.html` in the root of your selected publishing folder. No build step or backend is required. This README is separate from the app and is not required for it to run.
+
+## Project
+
+Negative is a companion to MondriApp, designed around tactile, minimalist, pressure-free creative play.
